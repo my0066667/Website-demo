@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Demo cửa hàng Hiên</title>
+<meta name="claude:search" content="Bản demo website bán hàng tối giản bằng tiếng Việt cho cửa hàng gốm và đồ gia dụng mẫu tên Hiên. Người xem duyệt danh mục, lọc và tìm sản phẩm, chọn màu và cỡ, thêm nhanh vào giỏ, đặt hàng thử qua form giao hàng và trang xác nhận, đọc trang giới thiệu, liên hệ và bốn chính sách. Nền trắng, chữ đen than, nút xanh lam, ảnh sản phẩm lớn. Còn gọi là giao diện mẫu thương mại điện tử, e-commerce storefront template.">
+<meta name="description" content="Hiên: gốm, đèn và đồ gia dụng cho ngôi nhà Việt.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#noi-dung" id="skip">Bỏ qua điều hướng</a>
+
+<header id="header">
+  <div class="bar"><div class="wrap">
+    <a class="logo" href="#home" data-shop="name">Hiên</a>
+    <div class="tools">
+      <button id="open-search" aria-haspopup="dialog" aria-label="Tìm kiếm"><svg width="21" height="21" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="m14 14 5 5"/></svg></button>
+      <button id="open-cart" aria-haspopup="dialog"><svg width="21" height="21" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 7h15l-1 12H4L3 7Z"/><path d="M7 9V5.5a3.5 3.5 0 0 1 7 0V9"/></svg><span class="sr">Giỏ hàng</span><span id="count">(0)</span></button>
+    </div>
+  </div></div>
+  <nav class="main" aria-label="Chính">
+    <a href="#shop" data-nav="shop">Cửa hàng</a>
+    <button id="cats-btn" aria-expanded="false" aria-controls="cats">Danh mục <svg width="11" height="7" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m1 1 4.5 4.5L10 1"/></svg></button>
+    <a href="#about" data-nav="about">Giới thiệu</a>
+    <a href="#contact" data-nav="contact">Liên hệ</a>
+  </nav>
+  <div id="cats" hidden><ul class="wrap" id="cats-list"></ul></div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section data-view="home">
+  <div class="hero">
+    <picture><source media="(max-width:760px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="Lọ gốm xanh lam cắm cành nụ trắng, cạnh lọ cổ cao, chén ngọc và chồng bát trong nắng cửa sổ" width="2400" height="1350"></picture>
+    <div class="wrap"><h1>Đồ gốm cho bữa cơm nhà</h1><a class="btn" href="#shop">Khám phá ngay</a></div>
+  </div>
+  <h2 class="sr">Danh mục</h2>
+  <div class="tiles" id="tiles"></div>
+  <div class="wrap sec">
+    <div class="top"><h2>Sản phẩm nổi bật</h2><a class="link" href="#shop">Xem tất cả</a></div>
+    <div class="grid" id="hot"></div>
+  </div>
+  <div class="vows sec"><h2 class="sr">Cam kết</h2><ul class="wrap">
+    <li><h3>Giao hàng toàn quốc</h3><p>Bọc từng món, hộp hai lớp. Nhận hàng sau 1 đến 5 ngày.</p><a class="link" href="#shipping">Xem cách giao hàng</a></li>
+    <li><h3>Đổi trả minh bạch</h3><p>Đổi trong 7 ngày. Hàng vỡ khi vận chuyển được đổi mới miễn phí.</p><a class="link" href="#returns">Xem điều kiện đổi trả</a></li>
+    <li><h3>Hỗ trợ nhanh chóng</h3><p>Gọi hoặc nhắn Zalo trong giờ làm việc, có người trả lời.</p><a class="link" href="#contact">Liên hệ cửa hàng</a></li>
+  </ul></div>
+</section>
+
+<section data-view="shop" hidden>
+  <div class="wrap shophead">
+    <h1 id="shop-title">Tất cả sản phẩm</h1>
+    <div class="filters">
+      <nav class="chips" id="chips" aria-label="Lọc theo danh mục"></nav>
+      <label class="sel" for="sort">Sắp xếp <select id="sort"><option value="hot">Nổi bật</option><option value="up">Giá thấp đến cao</option><option value="down">Giá cao đến thấp</option></select></label>
+    </div>
+    <div class="grid shop" id="list" style="padding-bottom:clamp(64px,8vw,112px)"></div>
+  </div>
+</section>
+
+<section data-view="product" hidden><div id="product"></div></section>
+
+<section data-view="about" hidden>
+  <div class="abouthero"><img src="img/about.webp" alt="Ấm trà trắng trên khay gỗ cùng hai chén trà xanh lam trong nắng" width="1800" height="1200"></div>
+  <div class="wrap sec split">
+    <h1>Những món đồ được dùng mỗi ngày</h1>
+    <div class="prose">
+      <p>Hiên chọn đồ gốm, đèn và đồ gỗ cho căn nhà bình thường: bát ăn cơm, ấm trà buổi sáng, ngọn đèn cạnh giường.</p>
+      <p>Mỗi món phải dùng tốt trước khi đẹp. Bát cầm không nóng tay, quai cốc đủ rộng, đèn không chói mắt. Màu sắc được giữ ít để các món dễ đứng cạnh nhau, dù bạn mua cách nhau vài năm.</p>
+      <p>Danh sách sản phẩm ngắn là có chủ ý. Chúng tôi chỉ bán những thứ mình muốn giữ lại trong nhà.</p>
+    </div>
+  </div>
+  <div class="facts sec"><dl class="wrap">
+    <div><dt>Dùng được lâu</dt><dd>Chất liệu bền, dáng đơn giản, không chạy theo mùa.</dd></div>
+    <div><dt>Mua bù khi vỡ</dt><dd>Lỡ vỡ một chiếc trong bộ, nhắn cửa hàng để mua lẻ đúng chiếc đó.</dd></div>
+    <div><dt>Nói rõ giới hạn</dt><dd>Món nào không vào được máy rửa bát, trang sản phẩm ghi rõ.</dd></div>
+  </dl></div>
+  <div class="wrap sec"><div class="top" style="margin:0"><h2>Xem các món đang có</h2><a class="btn" href="#shop">Vào cửa hàng</a></div></div>
+</section>
+
+<section data-view="contact" hidden>
+  <div class="wrap sec split">
+    <div>
+      <h1>Liên hệ</h1>
+      <p class="lead" style="margin:16px 0 28px">Hỏi về sản phẩm, đơn hàng hoặc đặt số lượng lớn.</p>
+      <dl class="ways">
+        <div><dt>Điện thoại, Zalo</dt><dd><a data-tel></a></dd></div>
+        <div><dt>Email</dt><dd><a data-mail></a></dd></div>
+        <div><dt>Địa chỉ</dt><dd data-shop="address"></dd></div>
+        <div><dt>Giờ làm việc</dt><dd data-shop="hours"></dd></div>
+      </dl>
+    </div>
+    <form class="msg" id="msg" novalidate>
+      <label for="f-name">Họ tên<input id="f-name" name="name" autocomplete="name" aria-describedby="e-name"><span class="err" id="e-name"></span></label>
+      <label for="f-contact">Số điện thoại hoặc email<input id="f-contact" name="contact" aria-describedby="e-contact"><span class="err" id="e-contact"></span></label>
+      <label for="f-text">Nội dung<textarea id="f-text" name="text" aria-describedby="e-text"></textarea><span class="err" id="e-text"></span></label>
+      <button class="btn">Gửi tin nhắn</button>
+      <p class="ok" id="msg-ok" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+
+<section data-view="checkout" hidden>
+  <div class="wrap sec">
+    <h1>Đặt hàng</h1>
+    <div class="empty" id="co-empty" hidden><h3>Giỏ hàng đang trống</h3><p>Chọn một món trước khi đặt hàng.</p><a class="btn" href="#shop">Xem sản phẩm</a></div>
+    <div class="co" id="co">
+      <form class="msg" id="order-form" novalidate>
+        <h2>Thông tin nhận hàng</h2>
+        <label for="o-name">Họ tên người nhận<input id="o-name" autocomplete="name" aria-describedby="oe-name"><span class="err" id="oe-name"></span></label>
+        <label for="o-phone">Số điện thoại<input id="o-phone" type="tel" autocomplete="tel" aria-describedby="oe-phone"><span class="err" id="oe-phone"></span></label>
+        <label for="o-city">Tỉnh, thành phố<select id="o-city" aria-describedby="oe-city o-eta"><option value="">Chọn tỉnh, thành phố</option></select><span class="err" id="oe-city"></span><span class="hint" id="o-eta" hidden></span></label>
+        <label for="o-ward">Phường, xã<input id="o-ward" aria-describedby="oe-ward"><span class="err" id="oe-ward"></span></label>
+        <label for="o-street">Số nhà, tên đường<input id="o-street" autocomplete="street-address" aria-describedby="oe-street"><span class="err" id="oe-street"></span></label>
+        <label for="o-note">Ghi chú (không bắt buộc)<textarea id="o-note" placeholder="Ví dụ: gọi trước khi giao"></textarea></label>
+        <fieldset class="pay"><legend>Cách thanh toán</legend>
+          <label><input type="radio" name="pay" value="cod" checked><span><b>Tiền mặt khi nhận hàng</b>Mở hộp kiểm tra rồi mới trả tiền.</span></label>
+          <label><input type="radio" name="pay" value="bank"><span><b>Chuyển khoản</b>Cửa hàng gửi thông tin tài khoản khi xác nhận đơn.</span></label>
+        </fieldset>
+        <button class="btn full" id="order-go"></button>
+        <p class="note">Bản demo: đơn hàng không được gửi đi. Khi đặt hàng, bạn đồng ý với <a class="in" href="#terms">điều khoản sử dụng</a>.</p>
+      </form>
+      <details class="osum" id="osum"><summary><span id="osum-h"></span></summary><div>
+        <div id="osum-lines"></div>
+        <dl><div><dt>Tạm tính</dt><dd id="osum-total"></dd></div><div><dt>Phí giao hàng</dt><dd>Báo khi xác nhận đơn</dd></div></dl>
+        <button class="rm" type="button" id="osum-edit">Sửa giỏ hàng</button>
+      </div></details>
+    </div>
+  </div>
+</section>
+
+<section data-view="done" hidden><div class="wrap sec done" id="done"></div></section>
+
+<section data-view="policy" hidden><div class="wrap pol"><nav id="pol-nav" aria-label="Chính sách"></nav><article id="pol"></article></div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#home" data-shop="name">Hiên</a>
+      <p><a data-mail></a><br><a data-tel></a><br><span data-shop="address"></span></p></div>
+    <div><h3>Cửa hàng</h3><ul id="foot-cats"></ul></div>
+    <div><h3>Hỗ trợ</h3><ul><li><a href="#about">Giới thiệu</a></li><li><a href="#contact">Liên hệ</a></li><li><a href="#privacy">Chính sách bảo mật</a></li><li><a href="#terms">Điều khoản sử dụng</a></li><li><a href="#returns">Chính sách đổi trả</a></li><li><a href="#shipping">Chính sách vận chuyển</a></li></ul></div>
+  </div>
+  <p class="fine">Bản demo giao diện. Tên cửa hàng, sản phẩm, giá và thông tin liên hệ là dữ liệu mẫu.</p>
+</div></footer>
+
+<div class="toast" id="toast"><p role="status" id="toast-text"></p><button id="toast-undo">Hoàn tác</button><button id="toast-cart">Xem giỏ</button></div>
+
+<dialog id="search" aria-label="Tìm kiếm"><div class="wrap">
+  <div class="srow"><input id="q" type="search" placeholder="Tìm bát, đèn, ấm trà" aria-label="Tìm sản phẩm" autocomplete="off"><button class="x" data-close aria-label="Đóng"><svg width="18" height="18" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 2 14 14M16 2 2 16"/></svg></button></div>
+  <p class="state" id="q-state" role="status"></p><div class="hits" id="hits"></div>
+</div></dialog>
+
+<dialog id="cart" aria-labelledby="cart-h">
+  <div class="chead"><h2 id="cart-h">Giỏ hàng</h2><button class="x" data-close aria-label="Đóng giỏ hàng"><svg width="18" height="18" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 2 14 14M16 2 2 16"/></svg></button></div>
+  <div class="lines" id="lines"></div>
+  <div class="sum" id="sum"><div class="row"><span>Tạm tính</span><span id="total"></span></div><p>Phí giao hàng được báo khi xác nhận đơn.</p><a class="btn full" href="#checkout">Đặt hàng</a></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
