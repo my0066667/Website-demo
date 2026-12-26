@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Dewly Blooms concept</title>
+<meta name="claude:search" content="Bản concept website cho tiệm quà Dewly Blooms, mở order theo từng dịp lễ. Người xem chuyển thử ba trạng thái sắp mở, đang mở, đã đóng, xem đồng hồ đếm ngược, lịch các mùa quà, quà mùa trước và soạn tin nhắn đặt qua Instagram. Tông xanh nước biển với ảnh thật của tiệm. Còn gọi là trang drop, pre-order gift shop.">
+<meta name="description" content="Dewly Blooms: quà tặng mở order theo từng dịp lễ. Hà Nội, ship toàn quốc.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--deep:#063f63;--sea:#0b6e9e;--aqua:#bdeaf3;--foam:#f2fcfe;--ink:#06324f;--hot:#ff7f9f;--gut:max(16px,5vw)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--foam);color:var(--ink);font:400 16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}img{display:block;width:100%;height:auto;object-fit:cover}
+h1,h2,h3,.big{font-family:"Baloo 2","Be Vietnam Pro",sans-serif;font-weight:700;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(40px,5.6vw,72px)}h2{font-size:clamp(30px,3.8vw,46px)}h3{font-size:23px}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}[hidden]{display:none!important}
+.wrap{max-width:1240px;margin-inline:auto}.band{padding:clamp(56px,7vw,100px) var(--gut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 28px;border:0;border-radius:26px;background:var(--hot);color:#3d0817;font-weight:600;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}.txt{min-height:44px;padding:0;border:0;background:none;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.demo{background:#fff;padding:8px var(--gut);font-size:15px}.demo .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.demo button{min-height:44px;padding:0 12px;border:0;border-radius:22px;background:#e2f5f9}.demo [aria-pressed=true]{background:var(--deep);color:#fff}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:0 var(--gut)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:62px}
+.logo{font:700 26px/1 "Baloo 2",sans-serif;text-decoration:none;white-space:nowrap}nav{display:flex;gap:28px}nav a{display:flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(760px,calc(100svh - 62px));background:linear-gradient(160deg,#074a73,#0c7bab 60%,#38aeca);color:#fff}
+.hero>div{padding:48px var(--gut);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px}
+.hero p{font-size:18px;max-width:40ch}.hero figure{margin:0;position:relative}.hero img{position:absolute;inset:0;height:100%;object-position:50% 60%}
+.hero figcaption{position:absolute;left:16px;bottom:16px;background:var(--deep);padding:5px 14px;border-radius:16px;font-size:14px}
+.count{display:flex;gap:clamp(18px,3vw,36px)}.count b{display:block;font:700 clamp(40px,5vw,62px)/1 "Baloo 2",sans-serif;font-variant-numeric:tabular-nums}.count span{font-size:15px}
+.steps{background:var(--aqua);padding-block:clamp(32px,4vw,52px)}.steps ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.steps li{border-top:4px solid #ffffffb3;padding-top:14px}.steps .on{border-color:var(--sea)}.steps b{display:block;font:700 21px/1.2 "Baloo 2",sans-serif}
+.top{display:grid;gap:8px;margin-bottom:clamp(26px,3.6vw,44px)}.top p{max-width:62ch}
+.goods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(14px,2.2vw,30px)}.goods img{aspect-ratio:4/5;border-radius:20px;margin-bottom:14px}.goods .p{font-weight:600;margin:2px 0 10px}
+.cal{background:var(--sea);color:#fff}.cal li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) auto;gap:8px 24px;align-items:center;padding:16px 0;border-top:1px solid #ffffff59}
+.cal .big{font-size:clamp(26px,3vw,38px)}.cal .now .big::after{content:"đợt tới";display:inline-block;margin-left:12px;padding:5px 12px;border-radius:14px;background:var(--hot);color:#3d0817;font:600 14px/1.2 "Be Vietnam Pro",sans-serif;vertical-align:middle}
+.past{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.past img{height:100%;border-radius:16px;aspect-ratio:3/4}.past .w{grid-column:span 2;grid-row:span 2}
+.old{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin-bottom:14px}
+footer{background:var(--deep);color:#fff}footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}footer .big{font-size:clamp(28px,4vw,44px);text-underline-offset:8px;text-decoration-thickness:2px}
+dialog{width:min(520px,100%);max-height:92dvh;border:0;padding:24px;border-radius:24px;background:#fff;color:var(--ink);overflow:auto}dialog::backdrop{background:#04263cb3}
+dialog form{display:grid;gap:14px;margin-top:12px}dialog label{font-weight:600}dialog input,dialog textarea{display:block;width:100%;min-height:48px;margin-top:6px;padding:10px 14px;border:1.5px solid #7fb4c7;border-radius:12px;background:#fff;font-weight:400;-webkit-appearance:none;appearance:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}pre{margin:0;padding:14px 16px;border-radius:16px 16px 16px 4px;background:#d9f3f8;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+@media(max-width:760px){nav a:not(.keep){display:none}.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero>div{padding-block:34px 28px}.hero figure{aspect-ratio:1}
+.steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}.goods{grid-template-columns:repeat(2,minmax(0,1fr))}.goods li:first-child{grid-column:1/-1}.goods li:first-child img{aspect-ratio:1}
+.cal li{grid-template-columns:minmax(0,1fr) auto}.cal li p{grid-row:2;grid-column:1/-1}.past{grid-template-columns:repeat(2,minmax(0,1fr))}
+dialog{margin:auto 0 0;max-width:none;width:100%;border-radius:24px 24px 0 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo"><div class="wrap" role="group" aria-label="Xem thử trạng thái">Xem thử: <button data-s="soon">Sắp mở</button><button data-s="open">Đang mở</button><button data-s="shut">Đã đóng</button></div></div>
+<header><div class="wrap"><a class="logo" href="#top">Dewly Blooms</a><nav aria-label="Chính"><a href="#qua">Quà đợt này</a><a href="#lich">Lịch mùa quà</a><a href="#cu">Mùa trước</a><a class="keep" href="https://www.instagram.com/dewly.blooms/" target="_blank" rel="noopener">Instagram</a></nav></div></header>
+<main id="top">
+<section class="hero"><div><h1 id="h"></h1><p id="lead"></p><div><p id="cl" style="margin-bottom:8px"></p><div class="count" id="count" role="timer"></div></div><button class="btn" id="cta"></button></div>
+<figure><img src="img/hoa-ly.jpg" alt="Bó hoa ly trắng và hồng đính đá nhiều màu" width="1100" height="1467"><figcaption>Bó hoa ly đính đá, mùa 20/10/2026</figcaption></figure></section>
+<section class="band steps"><ol class="wrap" id="steps"></ol></section>
+<section class="band" id="qua"><div class="wrap"><div class="top"><h2 id="gh"></h2><p id="gp"></p></div><ul class="goods" id="goods"></ul></div></section>
+<section class="band cal" id="lich"><div class="wrap"><div class="top"><h2>Lịch mùa quà 2027</h2><p>Mỗi dịp lễ tiệm mở order một đợt. Chọn dịp bạn cần để nhắn tiệm nhắc trước. Ngày trong bản concept là ngày mẫu.</p></div><ul id="cal"></ul></div></section>
+<section class="band" id="cu"><div class="wrap"><div class="top"><h2>Mùa trước: Noel 2026</h2></div><div class="old"><p>Cốc kẹo 45k, kẹo gậy 5k, kèm tag và nơ 6k.</p><p><b>Hết hàng ngày 23/12/2026</b></p></div>
+<div class="past"><img class="w" src="img/coc-thong.jpg" alt="Cốc kẹo Noel cạnh cây thông nhỏ trên nền nhung đỏ" loading="lazy"><img src="img/coc-keo.jpg" alt="Ba cốc kẹo buộc nơ trắng trên ghế gỗ" loading="lazy"><img src="img/keo-gay-tag.jpg" alt="Kẹo gậy kèm tag và nơ đỏ" loading="lazy"><img src="img/coc-cua.jpg" alt="Cốc kẹo Noel cạnh cửa kính" loading="lazy"><img src="img/coc-den.jpg" alt="Cốc kẹo Noel dưới đèn bàn" loading="lazy"></div></div></section>
+</main>
+<footer class="band"><div class="wrap"><div><p>Hoàng Mai, Thanh Xuân, Hà Nội. Ship toàn quốc.</p><a class="big" href="https://www.instagram.com/dewly.blooms/" target="_blank" rel="noopener">@dewly.blooms</a></div><a class="btn" href="https://ig.me/m/dewly.blooms" target="_blank" rel="noopener">Nhắn tin cho tiệm</a></div></footer>
+
+<dialog id="dlg" aria-labelledby="dt"><div class="head"><h3 id="dt"></h3><button class="txt" id="x">Đóng</button></div>
+<form id="f"><div id="more" style="display:grid;gap:14px"><div class="two"><label for="qty">Số lượng<input id="qty" type="number" min="1" value="1" inputmode="numeric"></label><label for="to">Giao tới<input id="to" placeholder="Quận hoặc tỉnh"></label></div><label for="card">Lời nhắn trên thiệp<textarea id="card" rows="2"></textarea></label></div>
+<pre id="msg"></pre><a class="btn" id="go" href="https://ig.me/m/dewly.blooms" target="_blank" rel="noopener">Sao chép và mở Instagram</a><small id="st" role="status">Dán tin nhắn vào khung chat Instagram rồi gửi.</small></form></dialog>
+
+<script>
+{
+/* ===== CHỈ SỬA PHẦN NÀY MỖI MÙA =====
+   open: ngày mở order, close: ngày cuối nhận đơn, day: ngày lễ. Trang tự đổi trạng thái theo ngày. */
+const SEASONS=[
+ {name:'Valentine',day:'2027-02-14',open:'2027-01-20',close:'2027-02-08'},
+ {name:'8/3',day:'2027-03-08',open:'2027-02-18',close:'2027-03-02'},
+ {name:'Tốt nghiệp',day:'2027-06-15',open:'2027-05-15',close:'2027-06-08'},
+ {name:'20/10',day:'2027-10-20',open:'2027-09-26',close:'2027-10-06'},
+ {name:'20/11',day:'2027-11-20',open:'2027-10-28',close:'2027-11-12'},
+ {name:'Noel',day:'2027-12-24',open:'2027-11-26',close:'2027-12-18'}
+];
+const GOODS=[
+ {name:'Bó hoa ly đính đá',price:'79k / bó',img:'hoa-ly'},
+ {name:'Cốc quà mix theo yêu cầu',price:'Giá theo món',img:'coc-mix'},
+ {name:'Kẹo gậy thắt nơ',price:'6k / cây',img:'keo-gay'}
+];
+/* ===================================== */
+const $=s=>document.querySelector(s),at=(d,end)=>+new Date(d+(end?'T23:59:59':'T00:00:00')),dm=d=>d.split('-').slice(1).reverse().map(Number).join('/'),D=864e5;
+const next=(a)=>SEASONS[SEASONS.indexOf(a)+1]||a;
+let shift=0,forced='',last='',ctx={};
+const now=()=>Date.now()+shift,cur=()=>SEASONS.find(s=>at(s.day,1)>=now())||SEASONS[SEASONS.length-1];
+const state=s=>now()<at(s.open)?'soon':now()<=at(s.close,1)?'open':'shut';
+function draw(){
+ const s=cur(),st=state(s),n=next(s),k=s.name+st;if(k===last)return tick();last=k;
+ $('#h').textContent={soon:`${s.name} mở order ngày ${dm(s.open)}`,open:`Đang mở order ${s.name}`,shut:`${s.name} đã đóng order`}[st];
+ $('#lead').textContent={soon:'Mẫu mới sẽ được công bố khi mở order. Nhắn tiệm để được nhắc trước.',open:`Tiệm nhận đơn đến hết ${dm(s.close)} và giao trước ${dm(s.day)}.`,shut:`Tiệm đang gói và giao quà. Đợt tới là ${n.name}, mở từ ${dm(n.open)}.`}[st];
+ $('#cl').textContent={soon:'Còn lại đến lúc mở',open:'Còn lại để đặt',shut:`Còn lại đến đợt ${n.name}`}[st];
+ $('#cta').textContent={soon:'Nhắc tôi khi mở order',open:'Chọn quà ngay',shut:`Nhắc tôi đợt ${n.name}`}[st];
+ $('#cta').onclick=()=>st==='open'?$('#qua').scrollIntoView():ask('remind',(st==='soon'?s:n).name);
+ const i={soon:0,open:1,shut:2}[st];
+ $('#steps').innerHTML=[['Mở order',`Từ ${dm(s.open)}`],['Nhận đơn',`Đến hết ${dm(s.close)}`],['Gói quà','Gói mới từng món'],['Giao quà',`Trước ${dm(s.day)}`]].map((x,j)=>`<li class="${j<=i?'on':''}"><b>${x[0]}</b>${x[1]}</li>`).join('');
+ $('#gh').textContent={soon:'Quà từng có ở tiệm',open:`Quà ${s.name}`,shut:'Quà của đợt vừa rồi'}[st];
+ $('#gp').textContent={soon:`Xem lại vài mẫu cũ trong lúc chờ mẫu ${s.name}.`,open:'Bản concept đang dùng mẫu cũ, sẽ thay bằng mẫu mới của đợt này.',shut:'Đợt này đã ngừng nhận đơn.'}[st];
+ $('#goods').innerHTML=GOODS.map((g,j)=>`<li><img src="img/${g.img}.jpg" alt="${g.name}" width="1100" height="1467"><h3>${g.name}</h3><p class="p">${g.price}</p>${st==='open'?`<button class="btn" data-g="${j}">Đặt món này</button>`:''}</li>`).join('');
+ $('#cal').innerHTML=SEASONS.map(x=>{const t=state(x);return `<li class="${x===(st==='shut'?n:s)?'now':''}"><span class="big">${x.name}</span><p>${t==='shut'?'Đã đóng order':`Nhận đơn ${dm(x.open)} đến ${dm(x.close)}`}</p>${t==='shut'?'<span></span>':`<button class="txt" data-r="${x.name}">${t==='open'?'Hỏi tiệm':'Nhắc tôi'}</button>`}</li>`}).join('');
+ document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===(forced||st)));tick();
+}
+function tick(){
+ const s=cur(),st=state(s),t=st==='open'?at(s.close,1):at((st==='soon'?s:next(s)).open),m=Math.max(0,Math.floor((t-now())/6e4));
+ $('#count').innerHTML=[[Math.floor(m/1440),'ngày'],[Math.floor(m/60)%24,'giờ'],[m%60,'phút']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+}
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{forced=b.dataset.s;const s=SEASONS[0];shift={soon:at(s.open)-12*D,open:at(s.close,1)-5.3*D,shut:at(s.close,1)+2*D}[forced]-Date.now();last='';draw()});
+function ask(kind,name){ctx={kind,name};$('#dt').textContent=kind==='buy'?name:`Nhắc tôi đợt ${name}`;$('#more').hidden=kind!=='buy';$('#more').style.display=kind==='buy'?'grid':'none';$('#st').textContent='Dán tin nhắn vào khung chat Instagram rồi gửi.';msg();$('#dlg').showModal()}
+function msg(){const v=k=>$('#'+k).value.trim();$('#msg').textContent=ctx.kind==='buy'?[`Chào Dewly Blooms, mình đặt "${ctx.name}", đợt ${cur().name}.`,`Số lượng: ${Math.max(1,parseInt(v('qty'))||1)}`,v('to')&&`Giao tới: ${v('to')}`,v('card')&&`Thiệp: ${v('card')}`].filter(Boolean).join('\n'):`Chào Dewly Blooms, khi nào mở order đợt ${ctx.name} thì nhắn mình với nhé!`}
+$('#f').oninput=msg;$('#f').onsubmit=e=>e.preventDefault();$('#x').onclick=()=>$('#dlg').close();$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$('#goods').onclick=e=>{const b=e.target.closest('[data-g]');if(b)ask('buy',GOODS[b.dataset.g].name)};
+$('#cal').onclick=e=>{const b=e.target.closest('[data-r]');if(b)ask('remind',b.dataset.r)};
+$('#go').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#msg').textContent);$('#st').textContent='Đã sao chép. Dán vào khung chat rồi gửi.'}catch{$('#st').textContent='Không sao chép được, bạn hãy bôi đen tin nhắn và sao chép bằng tay.'}});
+draw();setInterval(draw,15000);
+}
+</script>
+</body>
+</html>
